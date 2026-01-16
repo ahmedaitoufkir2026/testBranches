@@ -1,0 +1,85 @@
+
+
+<html>
+	<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	   
+<style>    
+
+</style>
+	</head>	
+	<body>
+	<ul class="menu">
+    <li>
+        <a href="Lister.php">Liste des employés</a>
+    </li>
+    <li>
+        <a href="Add_Ville.html">Ajouter</a>
+    </li>
+    <li>
+        <a href="Edit_Ville.html">Modifier</a>
+    </li>
+	 <li>
+        <a href="Delete_Ville.html">Supprimer</a>
+    </li>
+	 <li>
+        <a href="Find_Ville.html">Rechercher</a>
+    </li>
+</ul>
+
+
+		<h1>Liste des salariés</h1>
+		<table border="1">
+			<thead bgcolor="lime">
+				<tr>
+				     <th>code_Employé</th><th>Nom</th><th>Prenom</th><th>Date Recrutement</th>
+				     <th>Revenu (Dh)</th><th>intitulé_Fonction</th>
+				</tr>
+			</thead>
+			<tbody>
+			
+				<tr>
+					<td><?php echo htmlspecialchars($row['0']); ?></td>
+					<td><?php echo utf8_encode($row['1']); ?></td>
+					<td><?php echo utf8_encode($row['2']); ?></td>
+					<td><?php echo utf8_encode($row['3']); ?></td>
+					<td><?php echo utf8_encode($row['4']); ?></td>
+					<td><?php echo utf8_encode($row['5']); ?></td>
+				</tr>
+				<?php }; ?>
+			</tbody>
+		</table>
+		
+		
+		
+		<form method="post" action="p1.php">
+		(*)Pour les vacataires c'est le prix par heure
+		<br>
+		<br>
+		<select name="villes">
+
+		</select>
+		<input type='submit' value="ok"/>
+			<th> </th>
+				<th> </th>
+		</form>
+		<hr>
+
+
+		<h1>Liste de présence</h1>
+		<table border="1">
+			<thead bgcolor="lime">
+				<tr>
+				<th>Colde_CL</th>
+				<th>nom_CL</th>
+				<th>Type CL</th>
+				<th>Adresse CL</th>
+				</tr>
+			</thead>
+			<tbody>
+				
+			</tbody>
+		</table>
+
+	</body>
+</html>
